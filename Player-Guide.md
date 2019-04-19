@@ -61,3 +61,10 @@ Any `!r` /`!rp` manuever messages being created/edited by the players themselves
 
 
 Be sure the bot validates your manuever (and dice roll expression, if any) , before ending your turn otherwise it won't be stored in memory!
+
+____ 
+
+You (or any character-handle you assume under your username) can join a given Side available on the fecht, using the following command formats:
+
+- `join  Name Of Side`
+- `join :some-character-handle Name Of Side`
