@@ -68,3 +68,5 @@ You (or any character-handle you assume under your username) can join a given Si
 
 - `join  Name Of Side`
 - `join :some-character-handle Name Of Side`
+
+Be sure to match Name Of Side carefully to match exactly with what is shown. (It is case sensitive). In the event your name vanishes  from the Fecht roster, perhaps,  you might have mispelled it. This method (spelling the Name Of Side as something else like "dead") can also be used to hide your Name from the roster, especially if you're inactive/dead or something.
