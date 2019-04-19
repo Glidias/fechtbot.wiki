@@ -89,4 +89,6 @@ Second option `!res all` will execute all of the stored manuevers in stipulated 
 
 ### Editing resolvable manuevers
 
-To edit the manuevers, simply copy the entire text for pasting into chat. (On mobile app, you can tap hold on the message, wait for the dialog to appear, and hit on "Copy Text"), then paste it into chat box , adjust the values (be-careful, not to change the slot number!), and hit enter/submit. Voila, the bot should edit the message with the newly updated rolls, assuming your roll expression is valid.
+Editable manuevers are messages shown with a `!e` prefix by the Fechtbot, and typically contains the Play button that the GM can use to execute them.
+
+To edit the manuevers, simply copy the entire text from that message entry, for pasting into chat. (On mobile app, you can tap hold on the message, wait for the dialog to appear, and hit on "Copy Text"), then paste it into chat box , adjust the values (be-careful, not to change the slot number!), and hit enter/submit. Voila, the bot should edit the message with the newly updated rolls, assuming your roll expression is valid.
