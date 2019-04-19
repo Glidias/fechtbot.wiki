@@ -23,6 +23,8 @@ Reply slot manuever with `!rp [slot]` where `[slot]` refers to an integer of a s
 
 -  `!rp [slot] Label Of Manuever : Dice roll Expression # Any optional comments`
 
+eg. `!rp 2 Block: 5d10>=7 # You can't pass this!`
+
 __________
 
 
