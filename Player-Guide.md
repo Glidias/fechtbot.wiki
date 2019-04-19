@@ -32,7 +32,7 @@ __________
 
 -  `!r :character-handle Label Of Manuever : Dice roll expression # Any optional comments`
 
-A ": character-handle" statement can be used before a roll manuever (notice the colon, and the "character-handle" string to indicate a manuever being used under one of your characters.) This is to allow a single player user to manage multiple characters in a single turn. Example of users controlling various characters under his username can be found labeled like: @Glidias#0438:some-character-handle  . All character handles must be a single string seperated by dashses or underrscores, it's like a slug and should not contain additional colons or too fancy characters.
+A ": character-handle" statement can be used before a roll manuever (notice the colon, and the "character-handle" string to indicate a manuever being used under one of your characters.) This is to allow a single player user to manage multiple characters in a single turn. Example of users controlling various characters under his username can be found labeled like: @Glidias#0438:some-character-handle  . All character handles must be a single string seperated by dashses or underrscores, it's like another secondary user-id itself and should not contain additional colons or too fancy characters.
 
 ____
 All `!s` and `!say` commands can perform insta-resolved inline dice roll expressions. What you do is enclose the expression with backticks and the first backtick itself has a starting exclaimation mark like so:
