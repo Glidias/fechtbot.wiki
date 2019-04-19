@@ -40,7 +40,7 @@ All `!s` and `!say` commands can perform insta-resolved inline dice roll express
  !s Damaging !`4-2`, Thrust Hit location  !`1d10` 
 ```
 
-When it's your user turn, you may optionall roleplay a character with the `!say` command via a specific `:character-handle` prefix... like so:
+When it's your user turn, you may optionally roleplay a character with the `!say` command via a specific `:character-handle` prefix... like so:
 
 ```
 !say :orc-archer I am going to dish you out! Shoot !`8d10>=7` against target of RS 2
