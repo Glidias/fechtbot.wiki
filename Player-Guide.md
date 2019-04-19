@@ -38,7 +38,11 @@ All `!s` and `!say` commands can perform insta-resolved inline dice roll express
  !s Damaging !`4-2`, Thrust Hit location  !`1d10` 
 ```
 
-*Currently, there is no proper mechanism to edit `!s` and `!say` commands which is tricky since the outputted messages belong to the FechtBot. As of now, only the GM is able to delete off such messages via adding a reaction to it with a red :x: symbol. (Easily search for emoticon using : "X") to clean up messages.  Also , if a !say or !s  message "belongs" to you under similar matching display  member name, you can delete it with an "X" reaction. Only then you can then consider rewriting your message.
+When it's your user turn, you may roleplay a character with the `!say` command via `:character-handle` prefix... like so:
+`!say :orc-archer I am going to dish you out! Shoot 8d10>=7 against target of RS 2`
+---------------
+
+*Currently, there is no proper mechanism to edit `!s` and `!say` commands directly which is tricky since the outputted messages belong to the FechtBot. As of now, only the GM is able to delete off such messages via adding a reaction to it with a red :x: symbol. (Easily search for emoticon using : "X") to clean up messages.  Also , if a !say or !s  message "belongs" to you under similar matching display  member name, you can delete it with an :x: reaction. Only then you can then consider rewriting your message.
 
 _____________
 Any `!r` /`!rp` manuever messages being created/edited by the players themselves during their turn, will have the bot react to it to indicate if its a valid/rollable manuever expression. Here are the symbols. 
