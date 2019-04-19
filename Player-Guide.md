@@ -41,10 +41,11 @@ All `!s` and `!say` commands can perform insta-resolved inline dice roll express
 _____________
 Any `!r` /`!rp` manuever messages being created/edited by the players themselves during their turn, will have the bot react to it to indicate if its a valid/rollable manuever expression. Here are the symbols. 
 
-- Ok hand symbol indicates it's parsable and will be stored in the Fecht board after turn is done.
-- Dice symbol indicates  there's a roll expression detected for the manuever and you can roll it to trigger your maneuver immediately by clicking on the Dice symbol button instead of having it stored in the Fechtboard after the turn is done..
-- X symbol indicates invalid dice roll expression
-- ! symbol indicates it failed to match a `rp [slot]` manuever slot.
-- ? symbol indicates character-handle failed to find resolve to one that matches the current turn.
+- 👌 Ok hand symbol indicates it's parsable and will be stored in the Fecht board after turn is done.
+- 🎲 Dice symbol indicates  there's a roll expression detected for the manuever and you can roll it to trigger your maneuver immediately by clicking on the Dice symbol button instead of having it stored in the Fechtboard after the turn is done..
+- ❌ X symbol indicates invalid dice roll expression
+- ❗ ! symbol indicates it failed to match a `rp [slot]` manuever slot.
+- ❓ ? symbol indicates character-handle failed to find resolve to one that matches the current turn.
+
 
 Be sure the bot validates your manuever (and dice roll expression, if any) , before ending your turn otherwise it won't be stored in memory!
