@@ -24,10 +24,65 @@ By default, all Sides available for joining by anyone is shown only in the first
 
 Phases are means of advancing the game through various stages and will be used as a primary means of managing how manuevers (ie. user actions) are resolved based on various settings. The settings/examples will be covered in a seperate document.
 
-### Advancing the game
+Essentially, Phases is simply an ordered JSON-parsable array of objects. These make up an entire Round. 
 
-As of now, in order to advance the game forward, the GM has to manually set up turns for any given player using @<User> mentions. @<User> mentions can include an additional character-handle to represent a character under the user's control , such as `@<User>:some-custom-character-handle`.
+eg. Set up command for 3 empty phases using default settings.
+`!phase [{}, {}, {}]`
 
+Be warned though, when you reset the phases above in such a manner. the phase counter resets back to zero. Ensure you only do this when it's no one's turn and thus no one is busy!
 
+## Advancing the game
 
+The game has a standard counter in the format of:
 
+`<Round>.<Phase>:<Turn>.<MiscTurn>`
+
+As of now, `Turn` isn't used for the current alpha as it represents the automatic turn management counter progressing forward (auto-initiative management feature not included yet atm). So `MiscTurn` is used instead for multiple turns set up manually by the GM. Once the Round/Phase/Turn changes, MiscTurn typically resets back to zero.
+
+### Turn management
+
+As of now, in order to advance the game forward, the GM has to manually set up turns explicitly for specific players using @<User> mentions. @<User> mentions can include an additional character-handle to represent a character under the user's control , such as `@<User>:some-custom-character-handle`.
+
+- `!turn @<User2>`
+- `!turn @<User2> @<User3>`
+- `!turn @<User2>:friendly-guy`
+- `!turn @<User1>:some-custom-handle @<User1:another-character-handle> @<User2> @<User3>`
+
+You can set up turns for 1 or multiple users based on the mentions in your message.
+
+Take note that turn management commands are conventionally operated by the GM, but in the event he is not around, players may act as GM with regards to turn management. 
+
+To force a turn to end in it's current state, use: `!endturnall`
+
+To force a turn to be skipped and all turn sayings (`!say` commands) and manuevers being drafted to be cleared/ignored, use `!skipturnall`.
+
+Once a turn has finished due to  forced-ending or the mentioned players hit the Finish turn button, the GM may advance the game forward by either resolving any stored manuevers, setting up a new turn, or advancing to the next phase (or to a different phase). 
+
+Be warned though, once you proceed to a new phase, all stored manuevers will be deleted off!
+
+### Phases navigation
+
+Phase navigation commands can ONLY be used when it's not anyone's turn. eg. These are:
+
+- `!p >` Advance the phase a single step forward, or loops back to 1st phase (phase 1) for the next round if you are already at the last phase.
+- `!p >3` Advance forward to phase 3. If you are already in phase 3 or higher, this will advance forward to next round's phase 3.
+- `!p 0` Sets the phase to step 0. A "step 0" phase refers to a nameless(default setting) phase that can be used for miscellaneous  purposes, and turns are manually set by the GM for such cases or can be used to handle miscellaneous things outside the conventional game loop.
+
+Setting phase to a specific number within the current round
+- `!p 4` Sets the phase to step "4". (ie. the the phase) within the current round
+- `!p 1` Sets the phase to step "1" (ie. the 1st phase) within the current round
+
+### Resolving manuevers
+
+Unexecuted manuevers for players' turn, will be stored in the Fechtboard display. To spill these out and execute them, there are two options:
+
+1. `!res`
+2. `!res all`
+
+First option `!res` allows you selectively decide what rolls to execute, or edit/modify them. These are known as "resolvables" and they have a ▶ play button icon that the GM can use to execute the manuevers and any dice rolls assigned to them. The "resolvables" are listed in reverse order of  stipulated resolution order (depending on the phase settings). Thus, the "first to execute move" is listed bottomost. Typically, the GM clicks the play buttons from the bottom up order to execute the rolls.
+
+Second option `!res all` will execute all of the stored manuevers in stipulated resolution order. (depending on the phase settings).
+
+### Editing resolvable manuevers
+
+To edit the manuevers, simply copy the entire text for pasting into chat. (On mobile app, you can tap hold on the message, wait for the dialog to appear, and hit on "Copy Text"), then paste it into chat box , adjust the values (be-careful, not to change the slot number!), and hit enter/submit. Voila, the bot should edit the message with the newly updated rolls, assuming your roll expression is valid.
