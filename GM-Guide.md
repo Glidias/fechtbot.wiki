@@ -20,7 +20,7 @@ By default, all Sides available for joining by anyone is shown only in the first
 
  To hide all other empty Sides for shortened display, use `!sides-hide`. To also clean up any user character states (invalid users/invalid/mispelled/unused character handles, etc.) in the backend database storage/memory that happens to no longer belong to any listed Sides, you can use `!sides-purge`.
 
-A GM has the ability to force 1 or multiple users to join a given side with a single command. To do so, add any combination of user character mentions (eg. `<@User>`, `<@User>:some-characterhandle`) to the !join command, followed by the Name Of Side.
+A GM has the ability to force 1 or multiple users to join a given side with a single command. To do so, add any combination of user character mentions (eg. `<@User>`, `<@User>:some-characterhandle`) to the `!join` command, followed by the Name Of Side.
 
 `!join <@User> <@User>:servant <@User>:servant2 <@User2> Name Of Side`
 
