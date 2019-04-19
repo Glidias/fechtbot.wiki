@@ -1,3 +1,5 @@
+### Alpha 0.8 Guide
+
 When a fecht is in progress within a channel, you can make the following commands.
 
 - `!s [your message]` 
