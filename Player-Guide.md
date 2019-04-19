@@ -15,7 +15,7 @@ And roll  manuevers can be made during your turn  on phases which aren't reactio
 - `!r Label Of Manuever`
 - `!r Label Of Manuever # Any optional comments`
 
-Dice roll expressions is using an engine similar to roll20's. Some differences are the actual use of math Operators  which differentiates between `>=` vs `>`
+Dice roll expressions is using an engine *somewhat* similar to roll20's. Some differences are the actual use of math Operators  which differentiates between `>=` vs `>` . https://wiki.roll20.net/Dice_Reference
 
 ________________
 
