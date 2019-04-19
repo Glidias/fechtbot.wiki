@@ -40,7 +40,10 @@ All `!s` and `!say` commands can perform insta-resolved inline dice roll express
 
 When it's your user turn, you may roleplay a character with the `!say` command via `:character-handle` prefix... like so:
 
-`!say :orc-archer I am going to dish you out! Shoot 8d10>=7 against target of RS 2`
+```
+!say :orc-archer I am going to dish you out! Shoot !`8d10>=7` against target of RS 2
+```
+
 ---------------
 
 *Currently, there is no proper mechanism to edit `!s` and `!say` commands directly which is tricky since the outputted messages belong to the FechtBot. As of now, only the GM is able to delete off such messages via adding a reaction to it with a red :x: symbol. (Easily search for emoticon using : "X") to clean up messages.  Also , if a !say or !s  message "belongs" to you under similar matching display  member name, you can delete it with an :x: reaction. Only then you can then consider rewriting your message.
