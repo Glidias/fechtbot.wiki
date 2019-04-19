@@ -6,7 +6,7 @@ This is the guide for gamemasters (by default assigned to those that set up the 
 
 Basically, a Fecht can be hosted on any given text channel via the command: `!fechtstart`.  When a fecht is hosted, certain chat functions are locked and the chat channel operates in a special game mode. To stop hosting a fecht under that given channel, use `!fechtstop`. You can use this approach to restart a new fecht within the same channel as well.
 
-WARNING: I did not lock this command so it's available for everyone/anyone to use. (Be careful/polite not to kill off any game currently in progress unless you get persmission from the GM or something!).
+WARNING: I did not lock this command so it's available for everyone/anyone to use. (Be careful/polite not to kill off any game currently in progress unless you get persmission from the GM or something!). To be nice, do not set up a fecht in general chat channel or something. Find an appropiate (and available) channel to do so.
 
 ### Setting up Sides
 
