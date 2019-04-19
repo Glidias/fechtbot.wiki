@@ -46,6 +46,8 @@ When it's your user turn, you may optionally roleplay a character with the `!say
 !say :orc-archer I am going to dish you out! Shoot !`8d10>=7` against target of RS 2
 ```
 
+Make sure you spell your character handle (if any) correctly (it's case sensitive!), to ensure any say commands you make is valid and isn't demoted to "outgame" (colored black border).
+
 ---------------
 
 *Currently, there is no proper mechanism to edit `!s` and `!say` commands directly which is tricky since the outputted messages belong to the FechtBot. As of now, only the GM is able to delete off such messages via adding a reaction to it with a red :x: symbol. (Easily search for emoticon using : "X") to clean up messages.  Also , if a !say or !s  message "belongs" to you under similar matching display  member name, you can delete it with an :x: reaction. Only then you can then consider rewriting your message.
