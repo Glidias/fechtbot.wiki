@@ -97,7 +97,7 @@ resolveSort: {
 ### How to determine sorting scheme of turns for declaration and resolution order of manuevers?
 
 - `initSort` - Determine sorting scheme (0 - 3) for sorting turn initiatives (for declaring actions/manuevers)
-- `initIncludeZero` -  By default, any resulting initiative value of zero is filtered out of the sorting list for turn initiative order (for declaring actions/manuevers). If you wish to have it included, set this to `true`. Zero values are always found sorted in the middle of the list in between positive/negative values.
+- `initIncludeZero` -  By default, any resulting initiative value of zero is filtered out of the sorting list for turn initiative ladder (for declaring actions/manuevers). If you wish to have it included, set this to `true`. Zero values are always found sorted in the middle of the list in between positive/negative values.
 - `resolveSort` - Determine sorting scheme (0 - 3) for sorting resolution order. (top to bottom stored manuever list on Fechtboard body)
 
 
