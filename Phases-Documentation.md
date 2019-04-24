@@ -16,7 +16,7 @@ ________
 ### How to determine fixed turn initiative values for a phase that is enforced upon everyone?
 
 - `initVal` - (number) Set this to a non-zero value to enforce everyone to use this initiative value as his default.
-- `initTeam` - (number) Set this to `1` to use a character's listed Side index number (starting from base count 1: 1.., 2., etc.) as initiative value if he belongs to a listed Side in the Fecht settings. Use this typically for games that control as team-based initiative. Set this to `2` to cause other characters that don't belong to any given listed side as having an initiative value of zero.
+- `initTeam` - (number) Set this to `1` to use a character's listed Side index number (starting from base count 1: `1.`, `2.`, etc.) as initiative value if he belongs to a listed Side in the Fecht settings. Use this typically for games that control as team-based initiative. Set this to `2` to cause other characters that don't belong to any given listed side as having an initiative value of zero.
 - `initReact` - (number) Set this to `1` to use a character's last reaction manuever dice roll result (for a reaction-related phase) as initiative value, if available.  Set this to `2` to enforce an initiative value of zero in the event he fails to react for the last reaction-related phase.
 
 ### How to further control initiatives among characters found with similar initiative values?
