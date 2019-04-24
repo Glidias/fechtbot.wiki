@@ -178,12 +178,12 @@ Sorting schemes are from 0 to 3 are: (examples)
 Configure emoticon choices, description, and assosiated manuever rolls as an array of buttons each:
 
 For public channel reaction button rolls
-- `reacts` - public set of emoticons that is selectable
-- `reactsD` - public description of reacts
-- `reactsM` - public react Manuevers (use `manuever:roll #comment`) format.
+- `reacts` - public channel set of emoticons that is selectable
+- `reactsD` - public channel description of reacts
+- `reactsM` - public channel react Manuevers (use `manuever:roll #comment`) format.
 
 For Direct Message (DM) reaction button rolls
-- `dmReacts`  DM set of emoticons that is selectable
-- `dmReactsD`  DM  description of reacts
-- `dmReactsM`  DM react Manuevers (use `manuever:roll #comment`) format.
+- `dmReacts`  DM channel set of emoticons that is selectable
+- `dmReactsD`  DM  channel description of reacts
+- `dmReactsM`  DM channel react Manuevers (use `manuever:roll #comment`) format.
 
