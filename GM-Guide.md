@@ -26,7 +26,7 @@ A GM has the ability to force 1 or multiple users to join a given side with a si
 
 ### Setting up Phases
 
-Phases are means of advancing the game through various stages and will be used as a primary means of managing how manuevers (ie. user actions) are resolved based on various settings. The settings/examples will be covered in a seperate document.
+Phases are means of advancing the game through various stages and will be used as a primary means of managing how manuevers (ie. user actions) are resolved based on various settings. The settings/examples is covered in a seperate document here: https://github.com/Glidias/fechtbot/wiki/Phases-Documentation
 
 Essentially, Phases is simply an ordered JSON-parsable array of objects. These make up an entire Round. 
 
