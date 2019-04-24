@@ -79,8 +79,10 @@ Be warned though, once you proceed to a new phase, all stored manuevers will be 
 
 Phase navigation commands can ONLY be used when it's not anyone's turn. eg. These are:
 
-- `!p >` Advance the phase a single step forward, or loops back to 1st phase (phase 1) for the next round if you are already at the last phase.
+- `!p >` Advance the phase a single step forward, or loops back to 1st phase (phase 1) for the next round if you are already at the last phase. 
+- `!p >>` Force-advance forward to next round's "first" phase (phase 1, or phase 0 if no phases are configured). regardless of where you are.(notice the double arrows)
 - `!p >3` Advance forward to phase 3. If you are already in phase 3 or higher, this will advance forward to next round's phase 3.
+- `!p >>3` Force-advance forward to next round's phase 3 always, regardless of the situation, so long as phase 3 is available. (notice the double arrows)
 - `!p 0` Sets the phase to step 0. A "step 0" phase refers to a nameless(default setting) phase that can be used for miscellaneous  purposes, and turns are manually set by the GM for such cases or can be used to handle miscellaneous things outside the conventional game loop.
 
 Setting phase to a specific number within the current round
