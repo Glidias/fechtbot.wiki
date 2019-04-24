@@ -121,6 +121,7 @@ Sorting schemes are from 0 to 3 are: (examples)
 ```
 
 **1**: Lowest first (negative tier flip)
+```
 `1`
 `1.1`
 `1.2`
@@ -134,6 +135,7 @@ Sorting schemes are from 0 to 3 are: (examples)
 `-2.1`
 `-2.2`
 `-3`
+```
 
 **2**: Highest first
 ```
