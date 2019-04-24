@@ -122,7 +122,7 @@ For Direct Message (DM) reaction button rolls
 
 
 
-MongoDB Schema reference
+## MongoDB Schema reference
 
 ```
 name: {  // The label of the phase
