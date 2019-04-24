@@ -110,11 +110,13 @@ For Bout cycle
    {
         "name": "First Tempo",
         "initTeam": 1,
+        "initSort": 1,
         "resolveSort": 2
     },
     {
         "name": "Second Tempo",
         "initTeam": 1,
+        "initSort": 1,
         "resolveSort": 2
     }
 ]
