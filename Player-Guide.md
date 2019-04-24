@@ -1,4 +1,4 @@
-### Alpha 0.8 Guide
+### Alpha 1.0 Guide
 
 When a fecht is in progress within a channel, you can make the following commands.
 
@@ -72,3 +72,44 @@ You (or any character-handle you assume under your username) can join a given Si
 - `join :some-character-handle Name Of Side`
 
 Be sure to match Name Of Side carefully to match exactly with what is shown. (It is case sensitive). In the event your name vanishes  from the Fecht roster, perhaps,  you might have mispelled it. This method (spelling the Name Of Side as something else like "dead") can also be used to hide your Name from the roster, especially if you're inactive/dead or something.
+
+____
+
+## Initiative management
+
+Once you (or a character of yours) joins a Side, you may set your own (character's) initiative dice roll expression setup. Such a dice roll expression could be simply a constant (eg. `5`), some math expression (eg. `5+2`), or actual dice rolling (eg. `1d6`) as per standard similar to Roll20. This initiative value that you set up is unique per character and can be used to determine the order of your characters' turns on certain phases (depending on how a certain phase is configured by the GM).
+
+The following formats are considered valid:
+
+- !init [dice roll expression]
+- !init :some-character-handle [dice roll expression]
+- !init @YourUserIdMention:some-character-handle @YourUserIdMention:another-character-handle [dice roll expression]
+- !init [dice roll expression] @YourUserIdMention:some-character-handle @YourUserIdMention:another-character-handle
+- !init @YourUserIdMention:some-character-handle @YourUserIdMention [dice roll expression]
+- !init @YourUserIdMention:some-character-handle [dice roll expression] @YourUserIdMention
+
+The above commands using `!init` does not alter your position in the initiative ladder, but determines your position in the initaitive ladder for any relevant upcoming phases that is configured to use that character initiative value of yours. If, during a phase, you need to trigger the dice roll expression results immediately in order to SHIFT your current character initiative position up in the initiative ladder queue (this only works if the results managed to shift your position up the ladder),  you can use the `!init-t` command instead.
+
+The dice roll expression is a standard dice roll expression with the exception that any comments portion seperated by a `\`, eg. (`1d6>=4\vs`), will have the last portion  be used as flags to determine several options for the dice roll expression. Eg. a `s` character is found inside the list of comments shown in the `vs` part, which links to an option to use Successes instead.
+
+Here are the following character flags for dice roll expressions when setting initiative dice rolls.
+`s` - Use successes (instead of total) for resolving dice roll results to determine initiative value.
+`h` - If triggered on a public channel while a phase is in progress using `init-t` command, the resolved dice roll results are hidden from public view (but the dice roll expression is still shown).
+
+If you are not a GM, you can only set initiatives for your own characters. However, depending on what you agree with the GM, the GM might set up the initiatives for you instead.
+______
+
+## Communicating Fechtbot via DM (Direct-messages)
+
+This allows you to privately send instructions to Fechtbot.  By default, if you happen to trigger a reaction button on a given phase for a given fecht, you will be connected to that fecht channel via DM. However, if no such mechanism is available or you need to switch between channels or simply connect to a channel fecht in order to communicate via DM, you can use the command `!dmconnect` at the respective public channel accordingly.
+
+As of now, the following commands are available for usage via Direct Messages.
+
+- `!init`
+- `!init-t`
+
+Take note that using @mentions in DM channel is not really possible since it's only between you and the bot. 
+
+For these commands, you may refer to a specific character handle of yours by starting your remaining contents after the command with `:character-handle` prefix, similar to how you'd handle manuevers. 
+
+On the public fecht channel for `!init` related commands made on DM channel, the Fechtbot only indicates you were setting these values privately, but do not give further details on what you entered.
