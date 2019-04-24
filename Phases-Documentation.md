@@ -7,76 +7,112 @@ To set up a single phase, you can use the `!phase {}` command. TO set up multipl
 Here are the listed parameters for each phase `{}` and their formats
 
 ```
-            name: {
-                type: String,
-                trim: true,
-                default: ""
-            },
-            reactOnly: {
-                type: Number
-            },
-            reacts: [{
-                type: String,
-                trim: true,
-                default: ""
-            }],
-            initVal: {
-                type: Number,
-                default: 0
-            },
-            initSingle: {
-                type: Boolean,
-                default: false
-            },
-            dmReacts: [{
-                type: String,
-                trim: true,
-                default: ""
-            }],
-            reactsM: [{
-                type: String,
-                trim: true,
-                default: ""
-            }],
-            dmReactsM: [{
-                type: String,
-                trim: true,
-                default: ""
-            }],
-            reactsD: [{
-                type: String,
-                trim: true,
-                default: ""
-            }],
-            dmReactsD: [{
-                type: String,
-                trim: true,
-                default: ""
-            }],
-            floatUseCharInitInt: {
-                type: Boolean,
-                default: false
-            },
-            initReact: {
-                type: Number,
-                default: 0
-            },
-            initIncludeZero: {
-                type: Boolean,
-                default: false
-            },
-            initSort: {
-                type: Number,
-                default: 0
-            },
-            initTeam: {
-                type: Number,
-                default: 0
-            },
-            resolveSort: {  
-                type: Number,
-                default: 0
-            }
+name: {  // The label of the phase
+    type: String,
+    trim: true,
+    default: ""
+},
+reactOnly: {   
+    type: Number
+},
+reacts: [{
+    type: String,
+    trim: true,
+    default: ""
+}],
+initVal: {
+    type: Number,
+    default: 0
+},
+initSingle: {
+    type: Boolean,
+    default: false
+},
+dmReacts: [{
+    type: String,
+    trim: true,
+    default: ""
+}],
+reactsM: [{
+    type: String,
+    trim: true,
+    default: ""
+}],
+dmReactsM: [{
+    type: String,
+    trim: true,
+    default: ""
+}],
+reactsD: [{
+    type: String,
+    trim: true,
+    default: ""
+}],
+dmReactsD: [{
+    type: String,
+    trim: true,
+    default: ""
+}],
+floatUseCharInitInt: {
+    type: Boolean,
+    default: false
+},
+initReact: {
+    type: Number,
+    default: 0
+},
+initIncludeZero: {  
+    type: Boolean,
+    default: false
+},
+initSort: {
+    type: Number,
+    default: 0
+},
+initTeam: {
+    type: Number,
+    default: 0
+},
+resolveSort: {  
+    type: Number,
+    default: 0
+}
 ```
 
+
+### How to determine fixed turn initiative values for a phase that is enforced upon everyone?
+
+- `initVal`
+- `initTeam`
+- `initReact`
+
+### How to further control initiatives among characters found with similar initiative values?
+
+- `floatUseCharInitInt` In a situation where initiatives among characters happen to have the same initiative value due to fixed initiative values being set from above (`initVal`, `initTeam` or `initReact), a secondary value using the character's own initaitive value is used to help determine who comes first. ( lower character's individual initiative value will have his declaration turn arrive first).
+
+### How to always enforce single individual character turns even if characters happen to have the same initiative value?
+
+- `initSingle` Use this instead. Set this to `true`.
+
+### How to determine sorting scheme of turns for declaration and resolution order of manuevers?
+
+- `initSort`
+- `resolveSort`
+
+
+## Reaction-buttons related configuration
+
+- reactOnly - Set this to `1` to enforce a turn where it only finishes once everyone has submitted their required  reactions via the buttons and no other (typing) manuevers are allowed. Set this to `2` to allow turns to end (via End turn button) with reaction buttons also needed to be pressed.  Set this to `0` (default value if undefined) to only allow turns to end (via End turn button) with reaction buttons being optionally needed to be pressed. 
+
+Configure emoticon choices, description, and assosiated manuever rolls as an array of buttons each:
+
+For public channel reaction button rolls
+- `reacts` - public set of emoticons that is selectable
+- `reactsD` - public description of reacts
+- `reactsM` - public react Manuevers (use `manuever:roll #comment`) format.
+
+For Direct Message (DM) reaction button rolls
+- `dmReacts`  DM set of emoticons that is selectable
+- `dmReactsD`  DM  description of reacts
+- `dmReactsM`  DM react Manuevers (use `manuever:roll #comment`) format.
 
