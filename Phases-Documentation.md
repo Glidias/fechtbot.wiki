@@ -96,13 +96,40 @@ resolveSort: {
 
 ### How to determine sorting scheme of turns for declaration and resolution order of manuevers?
 
-- `initSort`
-- `resolveSort`
+- `initSort` - Determine sorting scheme (0 - 3) for sorting turn initiatives (for declaring actions/manuevers)
+- `initIncludeZero` -  By default, any resulting initiative value of zero is filtered out of the sorting list for turn initiative order (for declaring actions/manuevers). If you wish to have it included, set this to `true`. Zero values are always found sorted in the middle of the list in between positive/negative values.
+- `resolveSort` - Determine sorting scheme (0 - 3) for sorting resolution order. (top to bottom stored manuever list on Fechtboard body)
+
+
+Sorting schemes are from 0 to 3 are: (examples)
+
+`0`: Lowest first
+4
+4.1
+4.2
+3
+2
+2.1
+1
+1.2
+1.3
+-1
+-2
+-2.1
+-2.2
+-3
+
+`1`: Lowest first (negative flip)
+
+`2`: Highest first
+
+`3`: Highest first (negative flip)
+
 
 
 ## Reaction-buttons related configuration
 
-- reactOnly - Set this to `1` to enforce a turn where it only finishes once everyone has submitted their required  reactions via the buttons and no other (typing) manuevers are allowed. Set this to `2` to allow turns to end (via End turn button) with reaction buttons also needed to be pressed.  Set this to `0` (default value if undefined) to only allow turns to end (via End turn button) with reaction buttons being optionally needed to be pressed. 
+- `reactOnly` - Set this to `1` to enforce a turn where it only finishes once everyone has submitted their required  reactions via the buttons and no other (typing) manuevers are allowed. Set this to `2` to allow turns to end (via End turn button) with reaction buttons also needed to be pressed.  Set this to `0` (default value if undefined) to only allow turns to end (via End turn button) with reaction buttons being optionally needed to be pressed. 
 
 Configure emoticon choices, description, and assosiated manuever rolls as an array of buttons each:
 
