@@ -67,6 +67,7 @@ For skirmish
 
 For skirmish
 
+```
 !phase [
     {
         "name": "Round Initiative",
@@ -82,9 +83,11 @@ For skirmish
         "name": "Round Actions"
     }
 ]
+```
 
 Red/white throw for bouts
 
+```
 !phase [
     {
         "name": "Red/White Throw",
@@ -97,9 +100,11 @@ Red/white throw for bouts
         "dmReactsD": "your reaction (Red/White):"
     }
 ]
+```
 
 For Bout cycle
 
+```
 !phase [
    {
         "name": "First Tempo",
@@ -112,3 +117,4 @@ For Bout cycle
         "resolveSort": 2
     }
 ]
+```
