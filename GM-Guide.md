@@ -120,7 +120,7 @@ To kill a player (ie. mark him as "dead"), use the `!kill` command. To have him 
 - `!kill @Mentions`
 - `!kill @Mention:character-handle`
 
-You have to use any combination of specific user @Mentions/@Mention:character-handle in order to determine who you want to kill.
+You have to use any combination of specific user @Mentions/@Mention:character-handle in order to determine who you want to kill/skip/restore.
 
 ## Other misc commands
 
