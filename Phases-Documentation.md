@@ -4,6 +4,8 @@ This is the guide for gamemasters (by default assigned to those that set up the 
 
 To set up a single phase, you can use the `!phase {}` command. TO set up multiple phases, you can set up the `!phase []` command where within the `[]` array, you can set any combination of settings for each phase `{}`. Whatever you supply in the contents after `!phase` is a JSON-decodable string and must be valid JSON. 
 
+If you wish to see some examples...head on over to the https://github.com/Glidias/fechtbot/wiki/Phases-Examples link.
+
 Here are the listed parameters for each phase `{}` and their formats
 
 ```
