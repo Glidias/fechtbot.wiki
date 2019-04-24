@@ -21,7 +21,7 @@ ________
 
 ### How to further control initiatives among characters found with similar initiative values?
 
-- `floatUseCharInitInt` (boolean) In a situation where initiatives among characters happen to have the same initiative value due to fixed initiative values being set from above (`initVal`, `initTeam` or `initReact), a secondary value using the character's own initaitive value is used to help determine who comes first. ( lower character's individual initiative value will have his declaration turn arrive first).
+- `floatUseCharInitInt` (boolean) In a situation where initiatives among characters happen to have the same initiative value due to fixed initiative values being set from above (`initVal`, `initTeam` or `initReact`), a secondary value using the character's own initaitive value is used to help determine who comes first. ( lower character's individual initiative value will have his declaration turn arrive first).
 
 ### How to always enforce single individual character turns even if characters happen to have the same initiative value?
 
