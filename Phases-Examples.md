@@ -33,11 +33,13 @@ Regular bout cycle
 !phase [
 {
         "name": "First Action",
+        "initSort": 1,
         "resolveSort": 3,
         "initSingle": true
     },
     {
         "name": "Second Action",
+        "initSort": 1,
         "resolveSort": 3,
         "initSingle": true
     }
