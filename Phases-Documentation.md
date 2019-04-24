@@ -136,6 +136,7 @@ Sorting schemes are from 0 to 3 are: (examples)
 `-3`
 
 **2**: Highest first
+```
 `4`
 `4.1`
 `3`
@@ -149,8 +150,10 @@ Sorting schemes are from 0 to 3 are: (examples)
 `-2.1`
 `-2.2`
 `-3`
+```
 
 **3**:: Highest first (negative tier flip)
+```
 `4`
 `4.1`
 `3`
@@ -164,7 +167,7 @@ Sorting schemes are from 0 to 3 are: (examples)
 `-2.1`
 `-2.2`
 `-1`
-
+```
 
 ## Reaction-buttons related configuration
 
