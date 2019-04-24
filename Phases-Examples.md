@@ -76,7 +76,7 @@ For skirmish
         "reactOnly": 1,
         "reacts": ["🆗"],
         "dmReacts": ["🗡", "🏃", "🚶"], 
-        "dmReactsM": ["!r Red: 1d6", "!r White: 1d6", "!r White: 2d6"],
+        "dmReactsM": ["Red: 1d6", "White: 1d6", "White: 2d6"],
         "reactsD": "enter skirmish:",
         "dmReactsD": "your action type (Red/White/2-White):"
     },
@@ -96,7 +96,7 @@ Red/white throw for bouts
         "reactOnly": 1,
         "reacts": ["🆗"],
         "dmReacts": ["😡", "😷"], 
-        "dmReactsM": ["!r Red: 1d6", "!r White: 1d6"],
+        "dmReactsM": ["Red: 1d6", "White: 1d6"],
         "reactsD": "enter bout:",
         "dmReactsD": "your reaction (Red/White):"
     }
