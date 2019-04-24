@@ -39,9 +39,9 @@ Be warned though, when you reset the phases above in such a manner. the phase co
 
 The game has a standard counter in the format of:
 
-`<Round>.<Phase>:<Turn>.<MiscTurn>`
+`<Round>.<Phase>:<Step>.<MiscTurn>`
 
-As of now, `Turn` isn't used for the current alpha as it represents the automatic turn management counter progressing forward (auto-initiative management feature not included yet atm). So `MiscTurn` is used instead for multiple turns set up manually by the GM. Once the Round/Phase/Turn changes, MiscTurn typically resets back to zero.
+`Step`  represents the automatic turn management counter progressing forward via advancing turns forward via the `!t` command, based on the initaitive settings of the phase/individual characters. So `MiscTurn` is used instead for multiple turns set up manually by the GM via the `!turn` command. Once the Round/Phase/Step changes, MiscTurn typically resets back to zero.
 
 ### Managing initiatives
 
@@ -66,6 +66,13 @@ The GM can also manually trigger custom turns explicitly for specific players us
 You can set up turns for 1 or multiple users based on the mentions in your message.
 
 Take note that turn management commands are conventionally operated by the GM, but in the event he is not around, players may act as GM with regards to turn management. 
+
+Additionally, you can modify the current turn by adding new characters to it via the following commands instead:
+
+- `!turn-add` Adds mentioned characters to current turn
+- `!turn-in` Adds mentioned characters to current turn and removes off the mentioned characters from the initiative ladder if needed (so their turn will no longer come up next in the phase)
+
+...and specify any combination of user mentions (with their `:character-handles`) if needed accordingly.
 
 To force a turn to end in it's current state, use: `!endturnall`
 
