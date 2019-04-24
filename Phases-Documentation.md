@@ -6,6 +6,10 @@ To set up a single phase, you can use the `!phase {}` command. TO set up multipl
 
 If you wish to see some examples...head on over to the https://github.com/Glidias/fechtbot/wiki/Phases-Examples link.
 
+Otherwise, be prepared for some heavy documentation up ahead:
+
+________
+
 Here are the listed parameters for each phase `{}` and their formats
 
 ```
