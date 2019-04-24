@@ -92,8 +92,8 @@ The above commands using `!init` does not alter your position in the initiative 
 
 The dice roll expression is a standard dice roll expression with the exception that any comments portion seperated by a `\`, eg. (`1d6>=4\vs`), will have the last portion  be used as flags to determine several options for the dice roll expression. Eg. a `s` character is found inside the list of comments shown in the `vs` part, which links to an option to use Successes instead. If you need EXTRA comments in the dice roll expressions without the comments being treated as flags, you can enclose with comment with another `\` character. (eg. (`1d6>=4\Red\`) . Here are the following character flags for dice roll expressions when setting initiative dice rolls.
 
-`s` - Use successes (instead of total) for resolving dice roll results to determine initiative value.
-`h` - If triggered on a public channel while a phase is in progress using `init-t` command, the resolved dice roll results are hidden from public view (but the dice roll expression is still shown).
+- `s` - Use successes (instead of total) for resolving dice roll results to determine initiative value.
+- `h` - If triggered on a public channel while a phase is in progress using `init-t` command, the resolved dice roll results are hidden from public view (but the dice roll expression is still shown).
 
 If you are not a GM, you can only set initiatives for your own characters. However, depending on what you agree with the GM, the GM might set up the initiatives for you instead.
 ______
