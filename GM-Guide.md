@@ -1,4 +1,4 @@
-### Alpha 0.8 Guide
+### Alpha 1.0 Guide
 
 This is the guide for gamemasters (by default assigned to those that set up the Fecht).
 
@@ -18,7 +18,7 @@ You can assign 1 or more sides as you wish, or even set it to any empty array `[
 
 By default, all Sides available for joining by anyone is shown only in the first board entry typically. To re-reveal it, you can use the `!sides` command standalone. 
 
- To hide all other empty Sides for shortened display, use `!sides-hide`. To also clean up any user character states (invalid users/invalid/mispelled/unused character handles, etc.) in the backend database storage/memory that happens to no longer belong to any listed Sides, you can use `!sides-purge`.
+To hide all other empty Sides for shortened display, use `!sides-hide`. To also clean up any user character states (invalid users/invalid/mispelled/unused character handles,hidden characters, etc.) in the backend database storage/memory that happens to no longer belong to any listed Sides, you can use `!sides-purge`. However, some GMs might want to keep characters in hidden (unlisted) sides to act as surprise "enemies" ,etc. or just to save space.
 
 A GM has the ability to force 1 or multiple users to join a given side with a single command. To do so, add any combination of user character mentions (eg. `<@User>`, `<@User>:some-characterhandle`) to the `!join` command, followed by the Name Of Side.
 
@@ -43,9 +43,20 @@ The game has a standard counter in the format of:
 
 As of now, `Turn` isn't used for the current alpha as it represents the automatic turn management counter progressing forward (auto-initiative management feature not included yet atm). So `MiscTurn` is used instead for multiple turns set up manually by the GM. Once the Round/Phase/Turn changes, MiscTurn typically resets back to zero.
 
+### Managing initiatives
+
+Refer to the player guide.
+https://github.com/Glidias/fechtbot/wiki/Player-Guide#initiative-management
+
+The only difference is that the GM is able to set initiatives for other players as well.
+
+Additionally, the GM can use the `@everyone` / `@here` mention tags to target everyone in the fecht for initaitive related commands. If `@here` is included, he'll only target those "visible" characters found in the officially registered Sides of the Fecht (configured via `!sides`).
+
 ### Turn management
 
-As of now, in order to advance the game forward, the GM has to manually set up turns explicitly for specific players using @<User> mentions. @<User> mentions can include an additional character-handle to represent a character under the user's control , such as `@<User>:some-custom-character-handle`.
+If initiatives have been set up accordingly for any registered characters that have joined Sides for the Fecht (either via individual registered character initiative values or through phase initiative settings or a combination of both), the GM can advance the turn counter forward into the current phase (or through it) via the `!t` command for those registered characters. 
+
+The GM can also manually trigger custom turns explicitly for specific players using @<User> mentions. @<User> mentions can include an additional character-handle to represent a character under the user's control , such as `@<User>:some-custom-character-handle`.
 
 - `!turn @<User2>`
 - `!turn @<User2> @<User3>`
@@ -60,7 +71,7 @@ To force a turn to end in it's current state, use: `!endturnall`
 
 To force a turn to be skipped and all turn sayings (`!say` commands) and manuevers being drafted to be cleared/ignored, use `!skipturnall`.
 
-Once a turn has finished due to  forced-ending or the mentioned players hit the Finish turn button, the GM may advance the game forward by either resolving any stored manuevers, setting up a new turn, or advancing to the next phase (or to a different phase). 
+Once a turn has finished due to  forced-ending or the mentioned players hit the Finish turn button, the GM may advance the game forward by either resolving any stored manuevers `!res`/`!res all`, setting up a new custom manual turn `!turn`, or advancing to the next phase (or to a different phase) `!p`.  Or, if there are still remaining turns available up the initiative ladder, you will have the `!t` option listed in the menu.
 
 Be warned though, once you proceed to a new phase, all stored manuevers will be deleted off!
 
@@ -92,3 +103,16 @@ Second option `!res all` will execute all of the stored manuevers in stipulated 
 Editable manuevers are messages shown with a `!e` prefix by the Fechtbot, and typically contains the Play button that the GM can use to execute them.
 
 To edit the manuevers, simply copy the entire text from that message entry, for pasting into chat. (On mobile app, you can tap hold on the message, wait for the dialog to appear, and hit on "Copy Text"), then paste it into chat box , adjust the values (be-careful, not to change the slot number!), and hit enter/submit. Voila, the bot should edit the message with the newly updated rolls, assuming your roll expression is valid.
+
+### Managing player deaths/skip-turns
+
+To kill a player (ie. mark him as "dead"), use the `!kill` command. To have him be in an "inactive" state, in order to simply skip turns, use the `!skip` command instead. To restore his status back to "alive", use the `!restore` command instead.
+
+- `!kill @Mentions`
+- `!kill @Mention:character-handle`
+
+You have to use any combination of specific user @Mentions/@Mention:character-handle in order to determine who you want to kill.
+
+## Other misc commands
+
+- `!refresh` - Refreshes manually the current body Fecht board display post that shows the sides and any stored manuevers. 
