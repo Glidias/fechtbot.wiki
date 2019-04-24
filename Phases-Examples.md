@@ -46,6 +46,7 @@ Regular bout cycle
 
 For skirmish
 
+```
 !phase [{
     "name": "Phase 1",
     "resolveSort": 2,
@@ -61,7 +62,7 @@ For skirmish
     "resolveSort": 2,
     "initSingle": true
 }]
-
+```
 
 ## Sword and Scoundrel
 
