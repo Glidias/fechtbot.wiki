@@ -109,12 +109,12 @@ For Bout cycle
 !phase [
    {
         "name": "First Tempo",
-        "initTeam": 2,
+        "initTeam": 1,
         "resolveSort": 2
     },
     {
         "name": "Second Tempo",
-        "initTeam": 2,
+        "initTeam": 1,
         "resolveSort": 2
     }
 ]
