@@ -103,29 +103,65 @@ resolveSort: {
 
 Sorting schemes are from 0 to 3 are: (examples)
 
-**0**:
-
-`4`
-`4.1`
-`4.2`
-`3`
+**0**: Lowest first
+`-3`
+`-2.2`
+`-2.1`
+`-2`
+`-1`
+`1`
+`1.1`
+`1.2`
 `2`
 `2.1`
+`3`
+`4`
+`4.1`
+
+**1**: Lowest first (negative tier flip)
 `1`
+`1.1`
 `1.2`
-`1.3`
+`2`
+`2.1`
+`3`
+`4`
+`4.1`
 `-1`
 `-2`
 `-2.1`
 `-2.2`
 `-3`
 
-**1**: Lowest first (negative flip)
-
 **2**: Highest first
+`4`
+`4.1`
+`3`
+`2`
+`2.1`
+`1`
+`1.1`
+`1.2`
+`-1`
+`-2`
+`-2.1`
+`-2.2`
+`-3`
 
-**3**:: Highest first (negative flip)
-
+**3**:: Highest first (negative tier flip)
+`4`
+`4.1`
+`3`
+`2`
+`2.1`
+`1`
+`1.1`
+`1.2`
+`-3`
+`-2`
+`-2.1`
+`-2.2`
+`-1`
 
 
 ## Reaction-buttons related configuration
