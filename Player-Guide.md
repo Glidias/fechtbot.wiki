@@ -94,7 +94,7 @@ The dice roll expression is a standard dice roll expression with the exception t
 
 Here are the following character flags for dice roll expressions when setting initiative dice rolls.
 
-- `s` - Use successes (instead of total) for resolving dice roll results to determine initiative value.
+- `vs` - Use successes (instead of total) for resolving dice roll results to determine initiative value.
 - `h` - If triggered on a public channel while a phase is in progress using `init-t` command, the resolved dice roll results are hidden from public view (but the dice roll expression is still shown).
 
 If you are not a GM, you can only set initiatives for your own characters. However, depending on what you agree with the GM, the GM might set up the initiatives for you instead.
