@@ -104,6 +104,7 @@ resolveSort: {
 Sorting schemes are from 0 to 3 are: (examples)
 
 **0**: Lowest first
+```
 `-3`
 `-2.2`
 `-2.1`
@@ -117,6 +118,7 @@ Sorting schemes are from 0 to 3 are: (examples)
 `3`
 `4`
 `4.1`
+```
 
 **1**: Lowest first (negative tier flip)
 `1`
