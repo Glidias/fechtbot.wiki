@@ -81,14 +81,14 @@ Once you (or a character of yours) joins a Side, you may set your own (character
 
 The following formats are considered valid:
 
-- !init [dice roll expression]
-- !init :some-character-handle [dice roll expression]
-- !init @YourUserIdMention:some-character-handle @YourUserIdMention:another-character-handle [dice roll expression]
-- !init [dice roll expression] @YourUserIdMention:some-character-handle @YourUserIdMention:another-character-handle
-- !init @YourUserIdMention:some-character-handle @YourUserIdMention [dice roll expression]
-- !init @YourUserIdMention:some-character-handle [dice roll expression] @YourUserIdMention
+- `!init [dice roll expression]`
+- `!init :some-character-handle [dice roll expression]`
+- `!init @YourUserIdMention:some-character-handle @YourUserIdMention:another-character-handle [dice roll expression]`
+- `!init [dice roll expression] @YourUserIdMention:some-character-handle @YourUserIdMention:another-character-handle`
+- `!init @YourUserIdMention:some-character-handle @YourUserIdMention [dice roll expression]`
+- `!init @YourUserIdMention:some-character-handle [dice roll expression] @YourUserIdMention`
 
-The above commands using `!init` does not alter your position in the initiative ladder, but determines your position in the initaitive ladder for any relevant upcoming phases that is configured to use that character initiative value of yours. If, during a phase, you need to trigger the dice roll expression results immediately in order to SHIFT your current character initiative position up in the initiative ladder queue (this only works if the results managed to shift your position up the ladder),  you can use the `!init-t` command instead.
+The above commands using `!init` does not alter your position in the initiative ladder, but determines your position in the initiative ladder for any relevant upcoming phases that is configured to use that character initiative value of yours. If, during a phase, you need to trigger the dice roll expression results immediately in order to SHIFT your current character initiative position up in the initiative ladder queue (this only works if the results managed to shift your position up the ladder),  you can use the `!init-t` command instead.
 
 The dice roll expression is a standard dice roll expression with the exception that any comments portion seperated by a `\`, eg. (`1d6>=4\vs`), will have the last portion  be used as flags to determine several options for the dice roll expression. Eg. a `s` character is found inside the list of comments shown in the `vs` part, which links to an option to use Successes instead.
 
