@@ -115,7 +115,11 @@ To edit the manuevers, simply copy the entire text from that message entry, for 
 
 ### Managing player deaths/skip-turns
 
-To kill a player (ie. mark him as "dead"), use the `!kill` command. To have him be in an "inactive" state, in order to simply skip turns, use the `!skip` command instead. To restore his status back to "alive", use the `!restore` command instead.
+- To kill a player (ie. mark him as "dead"), use the `!kill` command. 
+
+- To have him be in an "inactive" state, in order to simply skip turns, use the `!skip` command instead. 
+
+- To restore his status back to "alive", use the `!restore` command instead.
 
 - `!kill @Mentions`
 - `!kill @Mention:character-handle`
