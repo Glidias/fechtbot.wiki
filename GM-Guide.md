@@ -121,6 +121,8 @@ To edit the manuevers, simply copy the entire text from that message entry, for 
 
 - To restore his status back to "alive", use the `!restore` command instead.
 
+Examples:
+
 - `!kill @Mentions`
 - `!kill @Mention:character-handle`
 
