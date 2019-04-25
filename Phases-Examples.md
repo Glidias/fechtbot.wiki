@@ -76,6 +76,8 @@ Eg. SoS bout setup. Manuevers with positive initiative typically resolve in reve
 
 ### For skirmish
 
+Typically set `!init @everyone 12+2d6`. So that those that didn't submit reactions during Round Initaitive phase will typically act after everyone else that did.
+
 ```
 !phase [
     {
@@ -90,6 +92,7 @@ Eg. SoS bout setup. Manuevers with positive initiative typically resolve in reve
     },
     {
         "name": "Round Actions"
+        "initReact": 1
     }
 ]
 ```
