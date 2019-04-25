@@ -4,7 +4,7 @@ For detailed documentation on all the options available, go to https://github.co
 
 ## Song of Swords
 
-Initial phases for Bout orientation declaration and target selection.
+### Initial phases for Bout orientation declaration and target selection.
 
 ```
 !phase [
@@ -27,7 +27,7 @@ Initial phases for Bout orientation declaration and target selection.
 ]
 ```
 
-Regular bout cycle
+### Regular bout cycle
 
 ```
 !phase [
@@ -52,7 +52,7 @@ Regular bout cycle
 
 Eg. SoS bout setup. Manuevers with positive initiative typically resolve in reverse order of declaration. Then, manuevers with negative initiative later typically  resolve in reverse order of declaration as well.
 
-For skirmish
+### For skirmish
 
 ```
 !phase [{
@@ -74,7 +74,7 @@ For skirmish
 
 ## Sword and Scoundrel
 
-For skirmish
+### For skirmish
 
 ```
 !phase [
@@ -94,7 +94,7 @@ For skirmish
 ]
 ```
 
-Red/white throw for bouts
+### Red/white throw for bouts
 
 ```
 !phase [
@@ -111,7 +111,7 @@ Red/white throw for bouts
 ]
 ```
 
-For Bout cycle
+### For Bout cycle
 
 ```
 !phase [
@@ -119,13 +119,15 @@ For Bout cycle
         "name": "First Tempo",
         "initTeam": 1,
         "initSort": 1,
-        "resolveSort": 2
+        "resolveSort": 2,
+        "negativeSlots": true
     },
     {
         "name": "Second Tempo",
         "initTeam": 1,
         "initSort": 1,
-        "resolveSort": 2
+        "resolveSort": 2,
+        "negativeSlots": true
     }
 ]
 ```
