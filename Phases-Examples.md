@@ -4,7 +4,7 @@ For detailed documentation on all the options available, go to https://github.co
 
 ## Song of Swords
 
-### Initial phases for Bout orientation declaration and target selection.
+### Initial phases for Bout orientation declaration and target selection. (if needed)
 
 ```
 !phase [
