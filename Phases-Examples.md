@@ -50,7 +50,7 @@ For detailed documentation on all the options available, go to https://github.co
 
 ![image](https://user-images.githubusercontent.com/190195/56710285-e7c87300-6757-11e9-9154-2e7b4b9bcb3b.png)
 
-Eg. SoS bout setup. Manuevers with positive initiative typically resolve in reverse order of declaration. Then, manuevers with negative initiative later typically  resolve in reverse order of declaration as well.
+Eg. SoS bout setup. Manuevers with positive initiative typically resolve in reverse order of declaration. Then, manuevers with negative initiative later typically  resolve in reverse order of declaration as well. Characters with their initiative values represented as "negative" numbers indicate those that "do not have the initiative".
 
 ### For skirmish
 
