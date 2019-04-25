@@ -32,6 +32,7 @@ ________
 - `initSort` - (int) Determine sorting scheme (0 - 3) for sorting turn initiatives (for declaring actions/manuevers)
 - `initIncludeZero` - (boolean) By default, any resulting initiative value of zero is filtered out of the sorting list for turn initiative ladder (for declaring actions/manuevers). If you wish to have it included, set this to `true`. Zero values are always found sorted in the middle of the list in between positive/negative values.
 - `resolveSort` - (int) Determine sorting scheme (0 - 3) for sorting resolution order. (top to bottom stored manuever list on Fechtboard body)
+- `negativeSlots` - (boolean) Set this to `true` to ensure any manuevers made by characters with negative initiative values, have their manuever slot values represented as negative slot values as well. Depending on the resolveSort setup (odd values 1 and 1), this can often be used to ensure characters with negative initiative values will always have their manuevers be listed last. (stipulated to typially execute last.)
 
 
 Sorting schemes are from 0 to 3 are: (examples)
@@ -194,6 +195,10 @@ initTeam: {
 resolveSort: {  
     type: Number,
     default: 0
+},
+negativeSlots: {
+    type: Boolean,
+    default: false
 }
 ```
 
